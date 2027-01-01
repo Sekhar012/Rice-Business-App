@@ -7,10 +7,10 @@ const App = () => {
   return (
 
   <> 
-<Index/>
+
 
 <Approutes/>
-
+<Index/>
 <Footer/>
 </> 
     
